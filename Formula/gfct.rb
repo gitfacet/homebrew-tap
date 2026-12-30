@@ -4,28 +4,28 @@
 class Gfct < Formula
   desc "GitFacet CLI — OIDC login to a gateway and git credential helper"
   homepage "https://gitfacet.com"
-  version "0.4.0"
+  version "0.5.0"
   license "MIT"
 
   on_macos do
     on_arm do
-      url "https://github.com/gitfacet/homebrew-tap/releases/download/v0.4.0/gfct-v0.4.0-aarch64-apple-darwin.tar.gz"
-      sha256 "83f36db8a247b6673825191d98821eb298feed505f906af3e70623264beeff7d"
+      url "https://github.com/gitfacet/homebrew-tap/releases/download/v0.5.0/gfct-v0.5.0-aarch64-apple-darwin.tar.gz"
+      sha256 "de132fb651aa8ba9ca3438e06a9b976c7f460ac1e34d43158676f9db011d6480"
     end
     on_intel do
-      url "https://github.com/gitfacet/homebrew-tap/releases/download/v0.4.0/gfct-v0.4.0-x86_64-apple-darwin.tar.gz"
-      sha256 "51798c88488b72f586fb41c288acede7c9cbe8ee5e5300ba9a9f2de45d8ad6b8"
+      url "https://github.com/gitfacet/homebrew-tap/releases/download/v0.5.0/gfct-v0.5.0-x86_64-apple-darwin.tar.gz"
+      sha256 "0da19e9b109d86d05f8cf18a4fd685242ff2f93171be008efbb0d58e064086f0"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/gitfacet/homebrew-tap/releases/download/v0.4.0/gfct-v0.4.0-aarch64-unknown-linux-musl.tar.gz"
-      sha256 "f40b3ec926469a33d789a7b624eb34870912f44960ad6c0353a5223cb1a2a718"
+      url "https://github.com/gitfacet/homebrew-tap/releases/download/v0.5.0/gfct-v0.5.0-aarch64-unknown-linux-musl.tar.gz"
+      sha256 "e9fa5b70101a303d23ef67e71abc61a932b7798ee2c1895ba6f8bd08e2221760"
     end
     on_intel do
-      url "https://github.com/gitfacet/homebrew-tap/releases/download/v0.4.0/gfct-v0.4.0-x86_64-unknown-linux-musl.tar.gz"
-      sha256 "3948f7c672ca66cdda75c6e2df040325216d34014ca5a5eb73c22c1d20a90bbf"
+      url "https://github.com/gitfacet/homebrew-tap/releases/download/v0.5.0/gfct-v0.5.0-x86_64-unknown-linux-musl.tar.gz"
+      sha256 "176e935164a7b2c22cba443aed89309d81bb047af757e4da22505fce7c31b93e"
     end
   end
 
